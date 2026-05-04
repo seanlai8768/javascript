@@ -1,2 +1,2 @@
 # javascript
-一點點的js範例
+a litle bit of javascript
